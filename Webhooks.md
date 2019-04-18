@@ -10,7 +10,7 @@ All the code is doing in this file, is routing all data for kazoo to, `@app.rout
 
 > with app.test_request_context('/kazoo', method='POST'):
         
-        assert request.path == '/kazoo'
-        assert request.method == 'POST'> 
+>         assert request.path == '/kazoo'
+>         assert request.method == 'POST' 
 
 This is just running some assertions t check ensure the data being sent is what was subscribed to.
