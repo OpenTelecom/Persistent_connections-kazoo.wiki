@@ -4,6 +4,8 @@ Welcome to the Persistent_connections-kazoo wiki!
 
 This file holds all the global variables that you will need for all the connections. It also parses the variables in databse.ini file to connect to the database remotely.
 
+This file contains all Global variables
+
 ```database.ini```
 
 This file contains all the parameters needed to connect to the database remotely.
