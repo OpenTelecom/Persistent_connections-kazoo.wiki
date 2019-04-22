@@ -8,7 +8,7 @@ The file also contains all the Global variables.
 
 ```database.ini```
 
-This file contains all the parameters needed to connect to the database remotely.
+This file contains all the parameters needed to connect to the database remotely hosted on the AWS CentOS Image.
 We will be using Postgres
 
 ```base.py```
